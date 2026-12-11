@@ -1,0 +1,1 @@
+2026-12-11 Run Fieldbox tracer bullet, write docs/designs/v1-spec.md, and run egm-review +fieldbox @laptop url:https://github.com/kiskaadee/fieldbox/issues/1
